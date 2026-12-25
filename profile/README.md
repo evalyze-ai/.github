@@ -16,9 +16,9 @@ A free skill that builds, reviews and repairs pitch decks from your own facts, s
 **v1.0, December 2026.** [Install it](https://github.com/evalyze-ai/no-slop-pitch-deck#install)
 
 ### [founder-fundraising-outreach](https://github.com/evalyze-ai/founder-fundraising-outreach)
-A Claude skill that helps founders write investor outreach that gets replies and reads like a human wrote it. It covers cold emails, follow-ups, replies to investor questions, due diligence prep, post-meeting recaps and pipeline stall recovery, all calibrated to how real fundraises run.
+A free skill that helps founders write to the right investors, in their own words, with numbers that match the deck. It checks your list, looks for someone who can introduce you, and flags lines that sound like a machine looked the investor up.
 
-**v0.10, in pilot with founders.** [Install it](https://github.com/evalyze-ai/founder-fundraising-outreach#install)
+**v1.0, December 2026.** [Install it](https://github.com/evalyze-ai/founder-fundraising-outreach#install)
 
 ### [awesome-startup-fundraising](https://github.com/evalyze-ai/awesome-startup-fundraising)
 A curated list of 90 tools and 29 guides for raising a round, plus free investor lists, accelerators, grants and tax credits, and the most active VCs and angels of 2026. Every entry was checked in October 2026, and anyone can suggest additions.
