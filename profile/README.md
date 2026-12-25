@@ -8,6 +8,13 @@ Most founders lose weeks researching investors, writing emails that get deleted,
 
 ## What we ship
 
+### [no-slop-pitch-deck](https://github.com/evalyze-ai/no-slop-pitch-deck)
+A free skill that builds, reviews and repairs pitch decks from your own facts, so yours doesn't look like everyone else's AI deck. You get an editable PowerPoint, a PDF, and a check of the finished file before an investor opens it. Works in Claude, Codex, Cursor and other agents.
+
+[![Before and after: two decks about the same invented company](https://raw.githubusercontent.com/evalyze-ai/no-slop-pitch-deck/main/docs/images/before-after.png)](https://github.com/evalyze-ai/no-slop-pitch-deck)
+
+**v1.0, December 2026.** [Install it](https://github.com/evalyze-ai/no-slop-pitch-deck#install)
+
 ### [founder-fundraising-outreach](https://github.com/evalyze-ai/founder-fundraising-outreach)
 A Claude skill that helps founders write investor outreach that gets replies and reads like a human wrote it. It covers cold emails, follow-ups, replies to investor questions, due diligence prep, post-meeting recaps and pipeline stall recovery, all calibrated to how real fundraises run.
 
